@@ -15,6 +15,7 @@ import { ServiceDetailModal } from './components/ServiceDetailModal';
 import { LegalModal } from './components/LegalModal';
 import { AboutPage } from './components/AboutPage';
 import { ServiceItem, LegalDocType } from './types';
+import { FloatingContactWidget } from './components/FloatingContactWidget';
 
 function HomePage({
   onOpenConsultation,
@@ -121,6 +122,7 @@ export default function App() {
 
   return (
     <BrowserRouter>
+      <FloatingContactWidget/>
       <Routes>
         <Route
           path="/"

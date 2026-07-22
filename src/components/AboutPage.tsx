@@ -43,7 +43,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onOpenConsultation, onOpen
               <span>About RRUP Advisory</span>
             </div>
             <h1 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white max-w-3xl">
-              Operator-Led Corporate Financial Leadership & Treasury Advisory
+              Operator-Led Corporate Financial Leadership & <br /> Treasury Advisory
             </h1>
             <p className="text-base sm:text-lg text-sage-light max-w-2xl leading-relaxed">
               Founded on two decades of hands-on financial stewardship inside major Indian industrial and trading groups, RRUP Advisory delivers high-conviction CFO-level guidance and treasury optimization.

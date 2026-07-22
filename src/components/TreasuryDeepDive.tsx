@@ -19,7 +19,7 @@ export const TreasuryDeepDive: React.FC<TreasuryDeepDiveProps> = ({ onOpenConsul
   return (
     <section id="treasury-deepdive" className="py-24 bg-sage-light/30 border-b border-border-subtle">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-        
+
         {/* Section Header */}
         <div className="max-w-3xl space-y-3">
           <div className="inline-flex items-center gap-2 bg-white border border-sage-border px-3.5 py-1 rounded-full text-xs font-bold text-forest uppercase tracking-wider shadow-2xs">
@@ -36,7 +36,7 @@ export const TreasuryDeepDive: React.FC<TreasuryDeepDiveProps> = ({ onOpenConsul
 
         {/* Balanced Two Panel Layout */}
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
-          
+
           {/* Left Panel: Treasury Architecture Snapshot */}
           <div className="lg:col-span-6 bg-white rounded-2xl p-8 border border-sage-border shadow-sm flex flex-col justify-between space-y-8">
             <div className="space-y-6">
@@ -112,7 +112,7 @@ export const TreasuryDeepDive: React.FC<TreasuryDeepDiveProps> = ({ onOpenConsul
 
               {/* Sliders */}
               <div className="space-y-6 mt-6">
-                
+
                 {/* FX Exposure Slider */}
                 <div className="space-y-2">
                   <div className="flex justify-between text-xs">
@@ -129,7 +129,7 @@ export const TreasuryDeepDive: React.FC<TreasuryDeepDiveProps> = ({ onOpenConsul
                     step="1"
                     value={annualFxMUSD}
                     onChange={(e) => setAnnualFxMUSD(Number(e.target.value))}
-                    className="w-full accent-sage bg-forest-light h-2 rounded-lg cursor-pointer"
+                    className="w-full accent-sage bg-forest-light outline-none h-2 rounded-lg cursor-pointer"
                   />
                   <div className="flex justify-between text-[10px] text-text-muted">
                     <span>$1M</span>
@@ -168,14 +168,14 @@ export const TreasuryDeepDive: React.FC<TreasuryDeepDiveProps> = ({ onOpenConsul
                   <div className="bg-forest-light/80 p-4 rounded-xl border border-sage/30">
                     <span className="text-[11px] text-sage-muted block font-medium">Est. FX Margin Recovery</span>
                     <span className="text-xl font-extrabold text-white mt-1 block">
-                      ${(fxSavingsUSD / 1000).toFixed(1)}k <span className="text-xs text-sage-muted font-normal">/yr</span>
+                      ${(fxSavingsUSD / 1000).toFixed(1)}k <span className="text-xs font-normal">/yr</span>
                     </span>
                     <span className="text-[10px] text-sage-muted/80 mt-1 block">via bank rate benchmarking</span>
                   </div>
 
                   <div className="bg-forest-light/80 p-4 rounded-xl border border-sage/30">
                     <span className="text-[11px] text-sage-muted block font-medium">Est. Liquidity Yield Gain</span>
-                    <span className="text-xl font-extrabold text-sage-muted mt-1 block">
+                    <span className="text-xl font-extrabold  mt-1 block">
                       ₹{yieldBoostINR.toFixed(1)} Lakhs <span className="text-xs font-normal">/yr</span>
                     </span>
                     <span className="text-[10px] text-sage-muted/80 mt-1 block">+1.85% APY over idle deposits</span>
