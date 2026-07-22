@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: 'Cinzel', Georgia, serif;
+
+  --color-forest: #0B2341;
+  --color-forest-dark: #061529;
+  --color-forest-light: #13335A;
+  --color-forest-border: #1E497C;
+  --color-sage: #22A01C;
+  --color-sage-hover: #1B8516;
+  --color-sage-light: #F0FDF4;
+  --color-sage-border: #BBF7D0;
+  --color-sage-muted: #4ADE80;
+  --color-warm-bg: #F8FAFC;
+  --color-text-main: #0F172A;
+  --color-text-muted: #475569;
+  --color-border-subtle: #E2E8F0;
+  --color-footer-muted: #94A3B8;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-text-main);
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--color-forest);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Custom animations & scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F9F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #C8DEC8;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CB89C;
+}
+
+/* Print styles for downloadable advisory memos or audit summaries */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
